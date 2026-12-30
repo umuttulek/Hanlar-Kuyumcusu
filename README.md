@@ -4,7 +4,9 @@ Kuyumculuk satışlarında güncel 24 ayar gram altın fiyatına göre **14, 18 
 
 ## Özellikler
 
-- **Güncel 24 Ayar Altın Fiyatı:** Tek alandan güncellenebilir; girilen fiyat `altinFiyati` çerezi (cookie) ile tarayıcıda 1 yıl süreyle hatırlanır.
+- **Güncel 24 Ayar Altın Fiyatı ve Dosya Desteği:**
+  - Fiyat arayüzden elle güncellenebilir veya bir `.txt` dosyası yüklenerek okunabilir (`3250.50`, `3250,50` veya `3.250,50` gibi düz metin sayı formatlarını destekler).
+  - Güncellenen ya da dosyadan okunan fiyat otomatik olarak yerel `fiyat.txt` dosyasına ve `altinFiyati` çerezine kaydedilir; sonraki açılışlarda doğrudan `fiyat.txt` dosyasından okunur.
 - **Ayar Seçimi ve Milyem Oranları:**
   - **14 Ayar:** `0.585`
   - **18 Ayar:** `0.750`
@@ -42,5 +44,6 @@ Tarayıcınızda `http://localhost:8000` adresini açarak uygulamayı kullanabil
 ```text
 Hanlar-Kuyumcusu/
 ├── index.php   # Hesaplama mantığı, arayüz ve stiller
+├── fiyat.txt   # Güncel 24 ayar gram altın fiyatı (düz metin)
 └── README.md   # Proje dokümantasyonu
 ```
