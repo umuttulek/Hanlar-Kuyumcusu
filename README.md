@@ -2,6 +2,9 @@
 
 Kuyumculuk satışlarında güncel 24 ayar gram altın fiyatına göre **14, 18 ve 22 ayar** altın bedeli, işçilik tutarı ve toplam satış fiyatını hesaplayan; yazdırılabilir satış hesap dökümü (fiş) sunan tek dosyalık PHP web uygulaması.
 
+## Sitenin Canlı Adresi
+http://umuttulek.com.tr/
+
 ## Ekran Görüntüleri
 
 ### Ana Panel ve Fiyat Yönetimi
